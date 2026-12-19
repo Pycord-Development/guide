@@ -9926,10 +9926,10 @@ sass-loader@^16.0.2:
   dependencies:
     neo-async "^2.6.2"
 
-sass@1.103.1:
-  version "1.103.1"
-  resolved "https://registry.yarnpkg.com/sass/-/sass-1.103.1.tgz#13b70f5ff69288db956dc27d27c8fb79f3a27c61"
-  integrity sha512-9icZURbP51S6S0QGoyaeqk9uB06GNWxsFYWfH5RgpFgqK5FA8tJcM3AdVxrZEVJ7dz+L87nG95gBKf4VuaMHGw==
+sass@2.2.0:
+  version "2.2.0"
+  resolved "https://registry.yarnpkg.com/sass/-/sass-2.2.0.tgz#0c4d6770c7740bd412dba96a597f945199b2bc21"
+  integrity sha512-+siJGE7GCLFbsU2n1E0QsqE0qwCqDRFTkCV12yfjTvHGT5i/n5GRYQia+IdbSQgKmAi6kxiZbd9ePPKqPA2RkA==
   dependencies:
     chokidar "^5.0.0"
     immutable "^5.1.5"
